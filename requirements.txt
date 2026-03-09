@@ -1,0 +1,16 @@
+# Core — CPU (recommended starting point)
+faster-whisper>=1.0.0
+
+# For HuggingFace transformers approach (alternative)
+# torch
+# transformers>=4.40.0
+# datasets[audio]
+# accelerate
+# librosa
+# soundfile
+
+# For word-level timestamps
+# whisperx
+
+# For original openai-whisper (requires separate FFmpeg install)
+# openai-whisper
